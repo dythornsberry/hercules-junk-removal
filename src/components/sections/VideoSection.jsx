@@ -11,7 +11,7 @@ const videoSchema = {
   "uploadDate": "2025-03-01",
   "embedUrl": "https://www.youtube.com/embed/_XXk67bDZOU",
   "url": "https://www.youtube.com/watch?v=_XXk67bDZOU",
-  "publisher": { "@id": "https://hercjunk.com" }
+  "publisher": { "@id": "https://hercjunk.com/#localbusiness" }
 };
 
 const VideoSection = () => {

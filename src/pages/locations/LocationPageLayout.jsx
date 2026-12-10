@@ -80,7 +80,7 @@ const LocationPageLayout = ({
       "priceSpecification": {
         "@type": "PriceSpecification",
         "minPrice": "99",
-        "maxPrice": "729",
+        "maxPrice": "649",
         "priceCurrency": "USD"
       }
     }
