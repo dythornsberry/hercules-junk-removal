@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button.jsx';
 import { Input } from '@/components/ui/input.jsx';
 import { Checkbox } from '@/components/ui/checkbox.jsx';
-import { Loader2, CheckCircle2, Phone, MessageCircle } from 'lucide-react';
+import { Loader2, CheckCircle2, Phone, MessageCircle, CalendarDays } from 'lucide-react';
 import { submitLead } from '@/lib/leadSubmission.js';
+import { CALENDLY_BOOKING_URL } from '@/lib/calendlyUtils.js';
 
 const DEFAULT_PHONE = '4254063445';
 const DEFAULT_PHONE_FORMATTED = '(425) 406-3445';
@@ -187,6 +188,9 @@ const CallbackSection = ({
                       </a>
                       <a href={`sms:${DEFAULT_PHONE}`} className="inline-flex items-center gap-2 py-2 text-[#FFC107] underline underline-offset-4">
                         <MessageCircle className="h-4 w-4" /> Text a photo
+                      </a>
+                      <a href={CALENDLY_BOOKING_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-2 text-white underline underline-offset-4">
+                        <CalendarDays className="h-4 w-4" /> Book online
                       </a>
                     </div>
                   </div>

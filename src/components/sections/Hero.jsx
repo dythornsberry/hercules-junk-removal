@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button.jsx';
 import { Input } from '@/components/ui/input.jsx';
 import { Checkbox } from '@/components/ui/checkbox.jsx';
-import { Phone, CheckCircle2, Loader2, ArrowRight, MessageCircle } from 'lucide-react';
+import { Phone, CheckCircle2, Loader2, ArrowRight, MessageCircle, CalendarDays } from 'lucide-react';
 import { submitLead } from '@/lib/leadSubmission.js';
+import { CALENDLY_BOOKING_URL } from '@/lib/calendlyUtils.js';
 
 const DEFAULT_PHONE = '4254063445';
 const DEFAULT_PHONE_FORMATTED = '(425) 406-3445';
@@ -83,7 +84,13 @@ const Hero = () => {
               <a href={`sms:${DEFAULT_PHONE}`} className="inline-flex items-center gap-2 py-2 text-base font-bold text-black underline underline-offset-4">
                 <MessageCircle className="h-5 w-5" /> Text a photo
               </a>
+              <a href={CALENDLY_BOOKING_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-2 text-base font-bold text-black underline underline-offset-4">
+                <CalendarDays className="h-5 w-5" /> Book a pickup online
+              </a>
             </div>
+            <a href="https://maps.google.com/?cid=2296336642177142583" target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-black hover:underline">
+              <span aria-hidden="true">★★★★★</span> 5.0 on Google · 9 reviews
+            </a>
           </div>
           <div className="bg-black p-4 sm:p-7 lg:row-span-2 lg:col-start-2 lg:row-start-1">
             {submissionStatus === 'success' ? (
